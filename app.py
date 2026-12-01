@@ -1,0 +1,5 @@
+print("================================")
+print("Hello from Docker!")
+print("My Python Application is Running.")
+print("Docker Container is Working Successfully!")
+print("================================")
